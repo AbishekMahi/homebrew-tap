@@ -1,6 +1,6 @@
 cask "chilli-terminal" do
-  version "1.8.0"
-  sha256 "523c702bb2df93141080f7876045f1117a7fb8f40cd92f9371bc8028b448e5b3"
+  version "1.9.0"
+  sha256 "f3bd0d348dad6ce3beaed2ed3129a75ea8c53e93790ca44a959192f880806a99"
 
   url "https://github.com/AbishekMahi/chilli-terminal/releases/download/v#{version}/Chilli-#{version}-mac-arm64.zip"
   name "Chilli Terminal"
